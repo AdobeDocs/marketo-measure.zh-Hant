@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 940fee4abd0e09b6bf513b5e7526d3c242bd31c7
+source-git-commit: da33730943944b81c0ff6c9070eb6ba9b524e0e3
 workflow-type: tm+mt
-source-wordcount: '341'
-ht-degree: 3%
+source-wordcount: '130'
+ht-degree: 16%
 ---
 # [!DNL Marketo Measure]資源清單 {#marketo-measure-resource-list}
 
@@ -48,7 +48,7 @@ ht-degree: 3%
 **報告**
 
 * [使用 [!DNL Marketo Measure]](/help/marketo-measure-salesforce-reporting/new-report-types/creating-custom-marketo-measure-report-types.md)建立自訂報告型別（如果您必須報告自訂銷售機會/連絡人/商機欄位）
-* [&#x200B; [!DNL Marketo Measure] 欄位的字彙表](/help/introduction-to-marketo-measure/overview-resources/glossary-of-marketo-measure-fields.md)
+* [ [!DNL Marketo Measure] 欄位的字彙表](/help/introduction-to-marketo-measure/overview-resources/glossary-of-marketo-measure-fields.md)
 
 **疑難排解**
 
@@ -57,46 +57,4 @@ ht-degree: 3%
 
 ## 影片 {#videos}
 
-以下影片可協助您快速上手：
-
-* [[!DNL Marketo Measure] 簡介訓練](https://share.vidyard.com/watch/Pb4DuWJwtFgw3jUBDGneb4？) （22分鐘）
-* [[!DNL Marketo Measure] 在SFDC中報告](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html?lang=zh-Hant) （30-45分鐘）
-
-**[[!DNL Marketo Measure] 101](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html?lang=zh-Hant) （~30分鐘）**
-
-此課程系列是設計為您瞭解[!DNL Marketo Measure]的基本概念的一般簡介。 它介紹歸因的概念、[!DNL Marketo Measure]作為工具的作用，以及[!DNL Marketo Measure]操作的一般架構。
-
-涵蓋的主題：
-
-* 什麼是歸因
-* 什麼是[!DNL Marketo Measure]
-* [!DNL Marketo Measure]資料
-* 接觸點
-* 歸因模型
-
-**[[!DNL Marketo Measure] 在SFDC中報告](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html?lang=zh-Hant) （30-45分鐘）**
-
-本課程系列旨在介紹已安裝到Salesforce中的[!DNL Marketo Measure]庫存報告。 這些報表是您使用[!DNL Marketo Measure]資料進行大部分報表的基礎。
-
-涵蓋的主題：
-
-* 依ID的銷售機會報表
-* 依據管道的銷售機會報表
-* 銷售機會/聯絡人（[!DNL Marketo Measure]人）依識別碼報告
-* 銷售機會/聯絡人（[!DNL Marketo Measure]人） （依管道報告）
-* 依ID列出的商機報表
-* 依據管道的機會報表
-
-**[頻道管理](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html?lang=zh-Hant)**
-
-本課程涵蓋您自訂[!DNL Marketo Measure]的各種方式，包括線上和離線追蹤。 此課程較為進階，可能並非適用於所有使用者。
-
-涵蓋的主題：
-
-* 線上頻道設定
-* 建立和編輯線上頻道規則
-* 將[!DNL Salesforce]行銷活動對應至管道
-* 行銷活動和行銷活動成員欄位
-* 離線管道管理
-
-以下是[所有初學者電子學習影片](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html?lang=zh-Hant)。
+請造訪[教學課程網站](https://experienceleague.adobe.com/zh-hant/docs/marketo-measure-learn/tutorials/overview){target="_blank"}來閱讀各種影片主題，並瞭解如何充分利用Adobe Marketo Measure。
